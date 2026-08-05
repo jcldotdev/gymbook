@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deportistas - GymBook</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav id="navbar" class="navbar"></nav>
+
+    <header class="header">
+        <div class="header__content">
+            <h1 class="header__title">Deportistas</h1>
+            <p class="page-header__text">GymBook existe por vosotros</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-header">
+            <div>
+                <h2 class="page-header__title">Nuestros expertos</h2>
+                <p class="page-header__text">Los deportistas que más rutinas han aportado.</p>
+            </div>
+
+            <div class="actions">
+                <a class="button" href="deportistaNuevo.html">Nuevo deportista</a>
+            </div>
+        </section>
+
+        <div id="mensaje" class="message"></div>
+
+        <section class="table-wrapper">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Alias</th>
+                        <th>Rutinas aportadas</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="deportistasBody">
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 GymBook</p>
+        <p>GymBook · Proyecto académico</p>
+    </footer>
+
+    <script type="module" src="js/pages/deportistaLista.js"></script>
+</body>
+</html>

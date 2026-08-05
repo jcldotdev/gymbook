@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nueva rutina - GymBook</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav id="navbar" class="navbar"></nav>
+
+    <header class="header">
+        <div class="header__content">
+            <h1 class="header__title">Nueva rutina</h1>
+            <p class="header__subtitle">Crea tu propia rutina.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-header">
+            <div>
+                <h2 class="page-header__title">Crear rutina</h2>
+                <p class="page-header__text">Adapta las rutinas a tu gusto.</p>
+            </div>
+
+            <div class="actions">
+                <a class="button button--secondary" href="rutinaLista.html">Volver</a>
+            </div>
+        </section>
+
+        <div id="mensaje" class="message"></div>
+
+        <form id="rutinaForm" class="form">
+            <div class="form__group">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" required>
+            </div>
+
+            <div class="form__group">
+                <label for="objetivo">Objetivo</label>
+                <input type="text" id="objetivo" required>
+            </div>
+
+            <div class="form__group">
+                <label for="diasSemana">Días iniciales por semana</label>
+                <input type="number" id="diasSemana" min="0" max="7" required>
+            </div>
+
+            <div class="form__group">
+                <label for="autor">Autor de la rutina</label>
+                <select id="autor" required>
+                    <option value="gymbook">GymBook</option>
+                </select>
+            </div>
+
+            <button class="button" type="submit">Guardar rutina</button>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 GymBook</p>
+        <p>GymBook · Proyecto académico</p>
+    </footer>
+
+    <script type="module" src="js/pages/rutinaNueva.js"></script>
+</body>
+</html>

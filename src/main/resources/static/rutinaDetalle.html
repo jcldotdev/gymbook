@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rutina completa - GymBook</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav id="navbar" class="navbar"></nav>
+
+    <header class="header">
+        <div class="header__content">
+            <h1 class="header__title">Rutina completa</h1>
+            <p class="header__subtitle">Consulta los datos, días y ejercicios de esta rutina</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-header">
+            <div>
+                <h2 class="page-header__title">Información de la rutina</h2>
+                <p class="page-header__text">Aquí puedes consultar la rutina completa y gestionar sus días de entrenamiento.</p>
+            </div>
+
+            <div class="actions">
+                <a class="button button--secondary" href="rutinaLista.html">Volver</a>
+            </div>
+        </section>
+
+        <div id="mensaje" class="message"></div>
+
+        <section id="detalleRutina" class="detail-card">
+        </section>
+
+        <section class="detail-card">
+            <h3>Días de entrenamiento</h3>
+            <p>
+                Consulta los días de esta rutina. Desde esta sección también puedes añadir,
+                editar o borrar días concretos.
+            </p>
+
+            <div id="botonesDiasRutina" class="actions actions--wrap">
+            </div>
+
+            <div id="contenidoDiasRutina" class="day-list">
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 GymBook</p>
+        <p>GymBook · Proyecto académico</p>
+    </footer>
+
+    <script type="module" src="js/pages/rutinaDetalle.js"></script>
+</body>
+</html>

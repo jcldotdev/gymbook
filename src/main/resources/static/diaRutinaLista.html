@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Días de rutina - GymBook</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav id="navbar" class="navbar"></nav>
+
+    <header class="header">
+        <div class="header__content">
+            <h1 class="header__title">Días de rutina</h1>
+            <p class="header__subtitle">Organiza cada rutina en días de entrenamiento</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-header">
+            <div>
+                <h2 class="page-header__title">Listado de días de rutina</h2>
+                <p class="page-header__text">Consulta y gestiona los días que forman cada rutina.</p>
+            </div>
+
+            <div class="actions">
+                <a class="button button--secondary" href="index.html">Inicio</a>
+                <a class="button" href="diaRutinaNuevo.html">Nuevo día</a>
+            </div>
+        </section>
+
+        <div id="mensaje" class="message"></div>
+
+        <section class="table-wrapper">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Día</th>
+                        <th>Rutina</th>
+                        <th>Ejercicios</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="diasRutinaBody">
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 GymBook</p>
+        <p>GymBook · Proyecto académico</p>
+    </footer>
+
+    <script type="module" src="js/pages/diaRutinaLista.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar grupo muscular - GymBook</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav id="navbar" class="navbar"></nav>
+
+    <header class="header">
+        <div class="header__content">
+            <h1 class="header__title">Editar grupo muscular</h1>
+            <p class="header__subtitle">Actualiza una categoría muscular</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-header">
+            <div>
+                <h2 class="page-header__title">Datos del grupo muscular</h2>
+                <p class="page-header__text">Modifica la información del grupo seleccionado.</p>
+            </div>
+
+            <div class="actions">
+                <a class="button button--secondary" href="grupoMuscularLista.html">Volver</a>
+            </div>
+        </section>
+
+        <div id="mensaje" class="message"></div>
+
+        <form id="grupoMuscularForm" class="form">
+            <div class="form__group">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" required>
+            </div>
+
+            <div class="form__group">
+                <label for="descripcion">Descripción</label>
+                <textarea id="descripcion" required></textarea>
+            </div>
+
+            <button class="button" type="submit">Guardar cambios</button>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 GymBook</p>
+        <p>GymBook · Proyecto académico</p>
+    </footer>
+
+    <script type="module" src="js/pages/grupoMuscularEditar.js"></script>
+</body>
+</html>

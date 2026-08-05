@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rutinas - GymBook</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav id="navbar" class="navbar"></nav>
+
+    <header class="header">
+        <div class="header__content">
+            <h1 class="header__title">Rutinas</h1>
+            <p class="header__subtitle">Consulta nuestras rutinas de entrenamiento</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-header">
+            <div>
+                <h2 class="page-header__title">Biblioteca de rutinas</h2>
+                <p class="page-header__text">Encuentra rutinas para todos los niveles.</p>
+            </div>
+
+            <div class="actions">
+                <a class="button" href="rutinaNueva.html">Nueva rutina</a>
+            </div>
+        </section>
+
+        <div id="mensaje" class="message"></div>
+
+        <section class="table-wrapper">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Objetivo</th>
+                        <th>Días</th>
+                        <th>Autor</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="rutinasBody">
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 GymBook</p>
+        <p>GymBook · Proyecto académico</p>
+    </footer>
+
+    <script type="module" src="js/pages/rutinaLista.js"></script>
+</body>
+</html>

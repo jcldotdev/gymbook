@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle de ejercicio - GymBook</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav id="navbar" class="navbar"></nav>
+
+    <header class="header">
+        <div class="header__content">
+            <h1 class="header__title">Detalle de ejercicio</h1>
+            <p class="header__subtitle">Consulta la información completa de un ejercicio</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-header">
+            <div>
+                <h2 class="page-header__title">Información del ejercicio</h2>
+                <p class="page-header__text">Aquí puedes consultar el tipo, dificultad y grupos musculares del ejercicio.</p>
+            </div>
+
+            <div class="actions">
+                <a class="button button--secondary" href="ejercicioLista.html">Volver</a>
+            </div>
+        </section>
+
+        <div id="mensaje" class="message"></div>
+
+        <section id="detalleEjercicio" class="detail-card">
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 GymBook</p>
+        <p>GymBook · Proyecto académico</p>
+    </footer>
+
+    <script type="module" src="js/pages/ejercicioDetalle.js"></script>
+</body>
+</html>

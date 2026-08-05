@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuevo deportista - GymBook</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav id="navbar" class="navbar"></nav>
+
+    <header class="header">
+        <div class="header__content">
+            <h1 class="header__title">Nuevo deportista</h1>
+            <p class="header__subtitle">Los deportistas son los que hacen grande a GymBook</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-header">
+            <div>
+                <h2 class="page-header__title">Crear deportista</h2>
+                <p class="page-header__text">Los nuevos deportistas empiezan como principiantes.</p>
+            </div>
+
+            <div class="actions">
+                <a class="button button--secondary" href="deportistaLista.html">Volver</a>
+            </div>
+        </section>
+
+        <div id="mensaje" class="message"></div>
+
+        <form id="deportistaForm" class="form">
+            <div class="form__group">
+                <label for="nombre">Alias público</label>
+                <input type="text" id="nombre" required>
+            </div>
+
+            <div class="form__group">
+                <label for="email">Email interno</label>
+                <input type="email" id="email" required>
+            </div>
+
+            <button class="button" type="submit">Guardar deportista</button>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 GymBook</p>
+        <p>GymBook · Proyecto académico</p>
+    </footer>
+
+    <script type="module" src="js/pages/deportistaNuevo.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios - GymBook</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav id="navbar" class="navbar"></nav>
+
+    <header class="header">
+        <div class="header__content">
+            <h1 class="header__title">Ejercicios</h1>
+            <p class="header__subtitle">Ejercicios de fuerza, cardio y movilidad</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-header">
+            <div>
+                <h2 class="page-header__title">Catálogo de ejercicios</h2>
+                <p class="page-header__text">Consulta los ejercicios disponibles y sus grupos musculares.</p>
+            </div>
+
+            <div class="actions">
+                <a class="button" href="ejercicioNuevo.html">Nuevo ejercicio</a>
+            </div>
+        </section>
+
+        <div id="mensaje" class="message"></div>
+
+        <section class="table-wrapper">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Grupos musculares</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="ejerciciosBody">
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 GymBook</p>
+        <p>GymBook · Proyecto académico</p>
+    </footer>
+
+    <script type="module" src="js/pages/ejercicioLista.js"></script>
+</body>
+</html>

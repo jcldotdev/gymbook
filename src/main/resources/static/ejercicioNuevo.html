@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuevo ejercicio - GymBook</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav id="navbar" class="navbar"></nav>
+
+    <header class="header">
+        <div class="header__content">
+            <h1 class="header__title">Nuevo ejercicio</h1>
+            <p class="header__subtitle">Añade un ejercicio al catálogo</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-header">
+            <div>
+                <h2 class="page-header__title">Crear ejercicio</h2>
+                <p class="page-header__text">Completa los datos principales del ejercicio.</p>
+            </div>
+
+            <div class="actions">
+                <a class="button button--secondary" href="ejercicioLista.html">Volver</a>
+            </div>
+        </section>
+
+        <div id="mensaje" class="message"></div>
+
+        <form id="ejercicioForm" class="form">
+            <div class="form__group">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" required>
+            </div>
+
+            <div class="form__group">
+                <label for="descripcion">Descripción</label>
+                <textarea id="descripcion" required></textarea>
+            </div>
+
+            <div class="form__group">
+                <label for="tipo">Tipo</label>
+                <select id="tipo" required>
+                    <option value="Fuerza">Fuerza</option>
+                    <option value="Cardio">Cardio</option>
+                    <option value="Movilidad">Movilidad</option>
+                </select>
+            </div>
+
+            <div class="form__group">
+                <label for="dificultad">Dificultad</label>
+                <select id="dificultad" required>
+                    <option value="Baja">Baja</option>
+                    <option value="Intermedia">Intermedia</option>
+                    <option value="Alta">Alta</option>
+                </select>
+            </div>
+
+            <div class="form__group">
+                <label>Grupos musculares</label>
+                <div id="gruposMusculares" class="checkbox-grid"></div>
+            </div>
+
+            <button class="button" type="submit">Guardar ejercicio</button>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 GymBook</p>
+        <p>GymBook · Proyecto académico</p>
+    </footer>
+
+    <script type="module" src="js/pages/ejercicioNuevo.js"></script>
+</body>
+</html>

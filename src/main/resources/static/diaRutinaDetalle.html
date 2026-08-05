@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle de día de rutina - GymBook</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav id="navbar" class="navbar"></nav>
+
+    <header class="header">
+        <div class="header__content">
+            <h1 class="header__title">Detalle de día de rutina</h1>
+            <p class="header__subtitle">Consulta los datos de un día de entrenamiento</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-header">
+            <div>
+                <h2 class="page-header__title">Información del día</h2>
+                <p class="page-header__text">Datos guardados para el día de rutina seleccionado.</p>
+            </div>
+
+            <div class="actions">
+                <a class="button button--secondary" href="diaRutinaLista.html">Volver</a>
+            </div>
+        </section>
+
+        <div id="mensaje" class="message"></div>
+
+        <section id="detalleDiaRutina" class="detail-card">
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 GymBook</p>
+        <p>GymBook · Proyecto académico</p>
+    </footer>
+
+    <script type="module" src="js/pages/diaRutinaDetalle.js"></script>
+</body>
+</html>

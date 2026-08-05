@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymBook</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav id="navbar" class="navbar"></nav>
+
+    <main class="container">
+        <section class="home-intro-card">
+            <h1 class="home-intro-card__title">GymBook</h1>
+            <p class="home-intro-card__text">
+                Tu biblioteca de rutinas para organizar entrenamientos, consultar ejercicios y descubrir aportaciones de otros deportistas.
+            </p>
+        </section>
+
+        <section class="menu-grid">
+            <a class="menu-card" href="rutinaLista.html">
+                <div class="menu-card__image menu-card__image--rutinas">
+                    <span class="menu-card__emoji">🏋️</span>
+                </div>
+                <div class="menu-card__body">
+                    <h3>Rutinas</h3>
+                    <p>Explora rutinas de fuerza, hipertrofia, cardio y movilidad.</p>
+                </div>
+            </a>
+
+            <a class="menu-card" href="deportistaLista.html">
+                <div class="menu-card__image menu-card__image--deportistas">
+                    <span class="menu-card__emoji">👤</span>
+                </div>
+                <div class="menu-card__body">
+                    <h3>Deportistas</h3>
+                    <p>Consulta autores, nivel y rutinas aportadas a GymBook.</p>
+                </div>
+            </a>
+
+            <a class="menu-card" href="ejercicioLista.html">
+                <div class="menu-card__image menu-card__image--ejercicios">
+                    <span class="menu-card__emoji">💪</span>
+                </div>
+                <div class="menu-card__body">
+                    <h3>Ejercicios</h3>
+                    <p>Revisa el catálogo de ejercicios y sus grupos musculares.</p>
+                </div>
+            </a>
+
+            <a class="menu-card" href="grupoMuscularLista.html">
+                <div class="menu-card__image menu-card__image--grupos">
+                    <span class="menu-card__emoji">🧠</span>
+                </div>
+                <div class="menu-card__body">
+                    <h3>Grupos musculares</h3>
+                    <p>Consulta zonas musculares y ejercicios asociados.</p>
+                </div>
+            </a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 GymBook</p>
+        <p>GymBook · Proyecto académico</p>
+    </footer>
+
+    <script type="module" src="js/pages/index.js"></script>
+</body>
+</html>

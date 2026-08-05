@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grupos musculares - GymBook</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav id="navbar" class="navbar"></nav>
+
+    <header class="header">
+        <div class="header__content">
+            <h1 class="header__title">Grupos musculares</h1>
+            <p class="header__subtitle">Clasifica los ejercicios por zona trabajada</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-header">
+            <div>
+                <h2 class="page-header__title">Listado de grupos musculares</h2>
+                <p class="page-header__text">Consulta las categorías musculares y los ejercicios asociados.</p>
+            </div>
+
+            <div class="actions">
+                <a class="button" href="grupoMuscularNuevo.html">Nuevo grupo</a>
+            </div>
+        </section>
+
+        <div id="mensaje" class="message"></div>
+
+        <section class="table-wrapper">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Ejercicios asociados</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="gruposMuscularesBody">
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 GymBook</p>
+        <p>GymBook · Proyecto académico</p>
+    </footer>
+
+    <script type="module" src="js/pages/grupoMuscularLista.js"></script>
+</body>
+</html>

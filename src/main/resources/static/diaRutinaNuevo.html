@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuevo día de rutina - GymBook</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav id="navbar" class="navbar"></nav>
+
+    <header class="header">
+        <div class="header__content">
+            <h1 class="header__title">Nuevo día de rutina</h1>
+            <p class="header__subtitle">Añade un día a una rutina de entrenamiento</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-header">
+            <div>
+                <h2 class="page-header__title">Crear día de rutina</h2>
+                <p class="page-header__text">Completa los datos principales del día.</p>
+            </div>
+
+            <div class="actions">
+                <a id="volverRutina" class="button button--secondary" href="rutinaLista.html">Volver</a>
+            </div>
+        </section>
+
+        <div id="mensaje" class="message"></div>
+
+        <form id="diaRutinaForm" class="form">
+            <div class="form__group">
+                <label for="rutina">Rutina</label>
+                <select id="rutina" required>
+                    <option value="">Selecciona una rutina</option>
+                </select>
+            </div>
+
+            <div class="form__group">
+                <label for="ordenDia">Día asignado</label>
+                <input type="number" id="ordenDia" min="1" required disabled>
+            </div>
+
+            <div class="form__group">
+                <label for="nombre">Nombre corto del día (opcional)</label>
+                <input type="text" id="nombre" placeholder="Ejemplo: Torso A, Pierna A, Push...">
+            </div>
+
+            <div class="form__group">
+                <label for="descripcion">Descripción</label>
+                <textarea id="descripcion" required></textarea>
+            </div>
+
+            <div class="form__group">
+                <label>Ejercicios</label>
+                <div id="ejercicios" class="checkbox-grid"></div>
+            </div>
+
+            <button class="button" type="submit">Guardar día</button>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 GymBook</p>
+        <p>GymBook · Proyecto académico</p>
+    </footer>
+
+    <script type="module" src="js/pages/diaRutinaNuevo.js"></script>
+</body>
+</html>
