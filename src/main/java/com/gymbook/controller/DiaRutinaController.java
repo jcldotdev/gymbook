@@ -46,6 +46,12 @@ public class DiaRutinaController {
         return ResponseEntity.ok(diaRutinaService.findAll());
     }
 
+    /** Devuelve los días de una rutina en orden de entrenamiento. */
+    @GetMapping(params = "rutinaId")
+    public ResponseEntity<List<DiaRutina>> findByRutinaId(@RequestParam Long rutinaId) {
+        return ResponseEntity.ok(diaRutinaService.findByRutinaId(rutinaId));
+    }
+
     /**
      * Obtiene un día de rutina por su identificador.
      *

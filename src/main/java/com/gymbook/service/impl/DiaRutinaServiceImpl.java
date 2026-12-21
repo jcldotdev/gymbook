@@ -53,6 +53,11 @@ public class DiaRutinaServiceImpl implements DiaRutinaService {
         return diaRutinaRepository.findAll();
     }
 
+    @Override
+    public List<DiaRutina> findByRutinaId(Long rutinaId) {
+        return diaRutinaRepository.findByRutinaIdOrderByOrdenDiaAsc(rutinaId);
+    }
+
     /**
      * {@inheritDoc}
      */

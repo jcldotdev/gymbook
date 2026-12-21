@@ -31,3 +31,21 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Configuración privada y datos locales ###
+.env
+.env.*
+!.env.example
+.npmrc
+application-local.properties
+application-local.yml
+application-local.yaml
+*.pem
+*.key
+*.p12
+*.jks
+*.mv.db
+*.trace.db
+*.sqlite
+*.sqlite3
+*.log

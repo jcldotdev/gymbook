@@ -26,6 +26,9 @@ public interface DiaRutinaService {
      */
     List<DiaRutina> findAll();
 
+    /** Devuelve los días de la rutina ordenados por su posición. */
+    List<DiaRutina> findByRutinaId(Long rutinaId);
+
     /**
      * Busca un día de rutina por su identificador.
      *
