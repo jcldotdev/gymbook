@@ -2,6 +2,9 @@ import { useEffect, useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { ChevronDown, LoaderCircle, Search, X, type LucideIcon } from 'lucide-react'
 
+export const marca = import.meta.env.BASE_URL + 'marca.svg'
+export const foto = (nombre: string) => `${import.meta.env.BASE_URL}images/${nombre}.webp`
+
 export function Mensaje({ titulo, accion, onClick }: {
   titulo: string
   accion?: string
@@ -57,7 +60,7 @@ export function Portada({ titulo, acento, imagen }: {
 }) {
   return (
     <div className="portada">
-      <img alt="" src={`/images/${imagen}.webp`} fetchPriority="high" />
+      <img alt="" src={foto(imagen)} fetchPriority="high" />
       <div className="wrap relative">
         <h1 className="titular">{titulo} <span className="block text-accent">{acento}</span></h1>
       </div>

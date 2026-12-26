@@ -4,7 +4,7 @@ import { ArrowLeft, CalendarDays, ChevronRight, UserRound } from 'lucide-react'
 import { obtenerDetalle, type DiaRutina } from './api'
 import { Ejercicios } from './Ejercicios'
 import { fotoRutina, frecuencia, tituloRutina } from './rutinas'
-import { Consulta } from './ui'
+import { Consulta, foto } from './ui'
 
 function Plan({ dias }: { dias: DiaRutina[] }) {
   const [seleccion, setSeleccion] = useState(0)
@@ -44,7 +44,7 @@ export function Detalle() {
           <>
             <title>{`${tituloRutina(rutina)} · GymBook`}</title>
             <div className="portada detalle">
-              <img src={`/images/${fotoRutina(rutina)}.webp`} alt="" />
+              <img src={foto(fotoRutina(rutina))} alt="" />
               <div className="wrap relative">
                 <h1 className="titular">{tituloRutina(rutina)}</h1>
                 <p className="mt-3 sm:text-lg">{rutina.objetivo}</p>

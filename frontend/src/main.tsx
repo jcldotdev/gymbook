@@ -1,11 +1,11 @@
 import { createRoot } from 'react-dom/client'
 import { useLayoutEffect } from 'react'
 import { BookOpen, Dumbbell } from 'lucide-react'
-import { BrowserRouter, Link, NavLink, Route, Routes, useLocation } from 'react-router'
+import { BrowserRouter, HashRouter, Link, NavLink, Route, Routes, useLocation } from 'react-router'
 import { Biblioteca } from './Biblioteca'
 import { Detalle } from './Detalle'
 import { Catalogo } from './Catalogo'
-import { Mensaje } from './ui'
+import { marca, Mensaje } from './ui'
 import './styles.css'
 
 function App() {
@@ -19,7 +19,7 @@ function App() {
       <header className="border-b border-white/10">
         <div className="wrap flex h-16 items-center justify-between sm:h-19">
           <Link to="/" className="marca flex items-center gap-2">
-            <img src="/marca.svg" alt="" className="w-8 sm:w-10" />
+            <img src={marca} alt="" className="w-8 sm:w-10" />
             GymBook
           </Link>
           <nav aria-label="Principal" className="flex h-full gap-5 sm:gap-10">
@@ -42,7 +42,10 @@ function App() {
   )
 }
 
+// En Pages el fragmento mantiene todas las recargas en /gymbook/.
+const Router = import.meta.env.MODE === 'demo' ? HashRouter : BrowserRouter
+
 // La búsqueda controlada por la URL necesita reflejar cada pulsación de inmediato.
 createRoot(document.getElementById('root')!).render(
-  <BrowserRouter useTransitions={false}><App /></BrowserRouter>,
+  <Router useTransitions={false}><App /></Router>,
 )

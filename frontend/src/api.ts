@@ -1,3 +1,7 @@
+import datos from './demo.json'
+
+const demo = import.meta.env.MODE === 'demo'
+
 export interface Rutina {
   id: number
   nombre: string | null
@@ -29,15 +33,35 @@ async function consultar<T>(ruta: string, signal: AbortSignal): Promise<T> {
   return respuesta.json()
 }
 
-export const obtenerRutinas = (signal: AbortSignal) =>
-  consultar<Rutina[]>('/rutinas', signal)
+export async function obtenerRutinas(signal: AbortSignal): Promise<Rutina[]> {
+  if (demo) return datos.rutinas
+  return consultar<Rutina[]>('/rutinas', signal)
+}
 
-export const obtenerEjercicios = (signal: AbortSignal) =>
-  consultar<Ejercicio[]>('/ejercicios', signal)
+export async function obtenerEjercicios(signal: AbortSignal): Promise<Ejercicio[]> {
+  if (demo) return datos.ejercicios
+  return consultar<Ejercicio[]>('/ejercicios', signal)
+}
 
-export async function obtenerDetalle(id: string, signal: AbortSignal) {
+export async function obtenerDetalle(id: string, signal: AbortSignal): Promise<{
+  rutina: Rutina
+  dias: DiaRutina[]
+}> {
   if (!/^\d+$/.test(id) || !Number.isSafeInteger(Number(id))) {
     throw new Response(null, { status: 404 })
+  }
+  if (demo) {
+    const rutina = datos.rutinas.find(item => item.id === Number(id))
+    if (!rutina) throw new Response(null, { status: 404 })
+    const dias = datos.dias.filter(dia => dia.rutinaId === rutina.id).map(dia => ({
+      ...dia,
+      ejercicios: dia.ejercicioIds.map(ejercicioId => {
+        const ejercicio = datos.ejercicios.find(item => item.id === ejercicioId)
+        if (!ejercicio) throw new Error(`Ejercicio desconocido: ${ejercicioId}`)
+        return ejercicio
+      }),
+    }))
+    return { rutina, dias }
   }
   const [rutina, dias] = await Promise.all([
     consultar<Rutina>(`/rutinas/${id}`, signal),

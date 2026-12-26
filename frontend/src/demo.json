@@ -1,0 +1,2381 @@
+{
+  "rutinas": [
+    {
+      "id": 1,
+      "nombre": "Torso/Pierna 4 días",
+      "objetivo": "Fuerza e hipertrofia",
+      "diasSemana": 4,
+      "deportista": null
+    },
+    {
+      "id": 2,
+      "nombre": "Fullbody 3 días",
+      "objetivo": "Acondicionamiento general",
+      "diasSemana": 3,
+      "deportista": null
+    },
+    {
+      "id": 3,
+      "nombre": "Movilidad general",
+      "objetivo": "Mantener movilidad general, cadera y estabilidad escapular",
+      "diasSemana": 1,
+      "deportista": null
+    },
+    {
+      "id": 4,
+      "nombre": "Principiante 3 días",
+      "objetivo": "Aprender básicos y ganar constancia",
+      "diasSemana": 3,
+      "deportista": null
+    },
+    {
+      "id": 5,
+      "nombre": "Fuerza 5x5",
+      "objetivo": "Rutina básica de fuerza con progresión simple",
+      "diasSemana": 3,
+      "deportista": null
+    },
+    {
+      "id": 6,
+      "nombre": "Cardio y movilidad",
+      "objetivo": "Mejorar resistencia y mantener articulaciones sanas",
+      "diasSemana": 3,
+      "deportista": null
+    },
+    {
+      "id": 7,
+      "nombre": "Base de fuerza 3 días",
+      "objetivo": "Rutina sencilla para volver a entrenar con básicos",
+      "diasSemana": 3,
+      "deportista": {
+        "nombre": "NoPainNoPaella"
+      }
+    },
+    {
+      "id": 8,
+      "nombre": "Cardio inicio 2 días",
+      "objetivo": "Rutina sencilla para crear hábito cardiovascular",
+      "diasSemana": 2,
+      "deportista": {
+        "nombre": "CardioLento"
+      }
+    },
+    {
+      "id": 9,
+      "nombre": "Pecho base 3 días",
+      "objetivo": "Rutina de pecho para mejorar técnica y volumen",
+      "diasSemana": 3,
+      "deportista": {
+        "nombre": "BancaONada"
+      }
+    },
+    {
+      "id": 10,
+      "nombre": "Banca técnica 2 días",
+      "objetivo": "Mejorar press banca sin acumular demasiada fatiga",
+      "diasSemana": 2,
+      "deportista": {
+        "nombre": "BancaONada"
+      }
+    },
+    {
+      "id": 11,
+      "nombre": "Pierna técnica 3 días",
+      "objetivo": "Rutina de pierna para mejorar patrones básicos",
+      "diasSemana": 3,
+      "deportista": {
+        "nombre": "SentadillaZen"
+      }
+    },
+    {
+      "id": 12,
+      "nombre": "Lower movilidad 2 días",
+      "objetivo": "Mantener movilidad y fuerza de tren inferior",
+      "diasSemana": 2,
+      "deportista": {
+        "nombre": "SentadillaZen"
+      }
+    },
+    {
+      "id": 13,
+      "nombre": "Torso hipertrofia 4 días",
+      "objetivo": "Rutina de torso con volumen equilibrado",
+      "diasSemana": 4,
+      "deportista": {
+        "nombre": "HierroYPaciencia"
+      }
+    },
+    {
+      "id": 14,
+      "nombre": "Glúteo y core 3 días",
+      "objetivo": "Rutina de glúteo con trabajo de abdomen",
+      "diasSemana": 3,
+      "deportista": {
+        "nombre": "HierroYPaciencia"
+      }
+    },
+    {
+      "id": 15,
+      "nombre": "Upper/Lower 4 días",
+      "objetivo": "Rutina equilibrada de torso y pierna",
+      "diasSemana": 4,
+      "deportista": {
+        "nombre": "GymBroGranada"
+      }
+    },
+    {
+      "id": 16,
+      "nombre": "Pecho/Espalda 3 días",
+      "objetivo": "Rutina centrada en torso para mejorar empuje y tracción",
+      "diasSemana": 3,
+      "deportista": {
+        "nombre": "GymBroGranada"
+      }
+    },
+    {
+      "id": 17,
+      "nombre": "Glúteo y pierna 4 días",
+      "objetivo": "Trabajo de tren inferior con énfasis en glúteo",
+      "diasSemana": 4,
+      "deportista": {
+        "nombre": "GymSister_92"
+      }
+    },
+    {
+      "id": 18,
+      "nombre": "Fullbody máquinas 3 días",
+      "objetivo": "Rutina accesible usando principalmente máquinas",
+      "diasSemana": 3,
+      "deportista": {
+        "nombre": "GymSister_92"
+      }
+    },
+    {
+      "id": 19,
+      "nombre": "Movilidad cadera 2 días",
+      "objetivo": "Sesiones cortas para mejorar cadera y columna",
+      "diasSemana": 2,
+      "deportista": {
+        "nombre": "GymSister_92"
+      }
+    },
+    {
+      "id": 20,
+      "nombre": "Powerbuilding 4 días",
+      "objetivo": "Fuerza en básicos con volumen de hipertrofia",
+      "diasSemana": 4,
+      "deportista": {
+        "nombre": "LevantadorDeHierros"
+      }
+    },
+    {
+      "id": 21,
+      "nombre": "Especialización banca 3 días",
+      "objetivo": "Aumentar frecuencia y técnica en press banca",
+      "diasSemana": 3,
+      "deportista": {
+        "nombre": "LevantadorDeHierros"
+      }
+    },
+    {
+      "id": 22,
+      "nombre": "Fuerza avanzada 5x5",
+      "objetivo": "Rutina de básicos con alta exigencia técnica",
+      "diasSemana": 3,
+      "deportista": {
+        "nombre": "LevantadorDeHierros"
+      }
+    },
+    {
+      "id": 23,
+      "nombre": "Torso pesado 2 días",
+      "objetivo": "Dos sesiones intensas de torso por semana",
+      "diasSemana": 2,
+      "deportista": {
+        "nombre": "LevantadorDeHierros"
+      }
+    },
+    {
+      "id": 24,
+      "nombre": "Pierna fuerza 2 días",
+      "objetivo": "Pierna con prioridad a sentadilla y peso muerto",
+      "diasSemana": 2,
+      "deportista": {
+        "nombre": "LevantadorDeHierros"
+      }
+    },
+    {
+      "id": 25,
+      "nombre": "Pull dominante 3 días",
+      "objetivo": "Rutina de espalda y bíceps con mucho volumen",
+      "diasSemana": 3,
+      "deportista": {
+        "nombre": "LevantadorDeHierros"
+      }
+    },
+    {
+      "id": 26,
+      "nombre": "Híbrida fuerza-cardio 5 días",
+      "objetivo": "Combina fuerza, resistencia y movilidad",
+      "diasSemana": 5,
+      "deportista": {
+        "nombre": "AceroParaLosBarcos"
+      }
+    },
+    {
+      "id": 27,
+      "nombre": "Push Pull Legs alto volumen",
+      "objetivo": "Rutina de seis días con enfoque de hipertrofia",
+      "diasSemana": 6,
+      "deportista": {
+        "nombre": "AceroParaLosBarcos"
+      }
+    },
+    {
+      "id": 28,
+      "nombre": "Espalda brutal 4 días",
+      "objetivo": "Especialización de espalda con trabajo de bíceps",
+      "diasSemana": 4,
+      "deportista": {
+        "nombre": "AceroParaLosBarcos"
+      }
+    },
+    {
+      "id": 29,
+      "nombre": "Cardio base 4 días",
+      "objetivo": "Construir resistencia sin castigar articulaciones",
+      "diasSemana": 4,
+      "deportista": {
+        "nombre": "AceroParaLosBarcos"
+      }
+    },
+    {
+      "id": 30,
+      "nombre": "Movilidad total 3 días",
+      "objetivo": "Movilidad para cadera, columna y hombro",
+      "diasSemana": 3,
+      "deportista": {
+        "nombre": "AceroParaLosBarcos"
+      }
+    },
+    {
+      "id": 31,
+      "nombre": "Fullbody pesado 3 días",
+      "objetivo": "Cuerpo completo con básicos exigentes",
+      "diasSemana": 3,
+      "deportista": {
+        "nombre": "AceroParaLosBarcos"
+      }
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": 1,
+      "nombre": "Press banca",
+      "descripcion": "Ejercicio básico de empuje horizontal. Principal: pecho. Secundarios: tríceps y hombro.",
+      "dificultad": "Intermedia",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 1,
+          "nombre": "Pecho"
+        },
+        {
+          "id": 7,
+          "nombre": "Tríceps"
+        },
+        {
+          "id": 5,
+          "nombre": "Hombro"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "Press inclinado",
+      "descripcion": "Ejercicio de empuje inclinado. Principal: pecho. Secundarios: tríceps y hombro.",
+      "dificultad": "Intermedia",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 1,
+          "nombre": "Pecho"
+        },
+        {
+          "id": 7,
+          "nombre": "Tríceps"
+        },
+        {
+          "id": 5,
+          "nombre": "Hombro"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "nombre": "Fondos en paralelas",
+      "descripcion": "Ejercicio de empuje con peso corporal. Principal: pecho. Secundarios: tríceps y hombro.",
+      "dificultad": "Alta",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 1,
+          "nombre": "Pecho"
+        },
+        {
+          "id": 7,
+          "nombre": "Tríceps"
+        },
+        {
+          "id": 5,
+          "nombre": "Hombro"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "nombre": "Flexiones",
+      "descripcion": "Ejercicio básico de empuje con peso corporal. Principal: pecho. Secundarios: tríceps y hombro.",
+      "dificultad": "Baja",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 1,
+          "nombre": "Pecho"
+        },
+        {
+          "id": 7,
+          "nombre": "Tríceps"
+        },
+        {
+          "id": 5,
+          "nombre": "Hombro"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "nombre": "Press con mancuernas",
+      "descripcion": "Ejercicio de empuje horizontal con mayor recorrido que la barra. Principal: pecho. Secundarios: tríceps y hombro.",
+      "dificultad": "Intermedia",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 1,
+          "nombre": "Pecho"
+        },
+        {
+          "id": 7,
+          "nombre": "Tríceps"
+        },
+        {
+          "id": 5,
+          "nombre": "Hombro"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "nombre": "Press declinado",
+      "descripcion": "Variante de press con énfasis en la zona inferior del pecho. Secundarios: tríceps y hombro.",
+      "dificultad": "Intermedia",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 1,
+          "nombre": "Pecho"
+        },
+        {
+          "id": 7,
+          "nombre": "Tríceps"
+        },
+        {
+          "id": 5,
+          "nombre": "Hombro"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "nombre": "Aperturas con mancuernas",
+      "descripcion": "Ejercicio de aislamiento para pecho con énfasis en control y recorrido.",
+      "dificultad": "Baja",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 1,
+          "nombre": "Pecho"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "nombre": "Pec deck",
+      "descripcion": "Ejercicio en máquina para aislar el pecho de forma controlada.",
+      "dificultad": "Baja",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 1,
+          "nombre": "Pecho"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "nombre": "Cruce de poleas",
+      "descripcion": "Ejercicio de aislamiento para pecho que permite mantener tensión durante todo el recorrido.",
+      "dificultad": "Intermedia",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 1,
+          "nombre": "Pecho"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "nombre": "Press máquina de pecho",
+      "descripcion": "Ejercicio guiado de empuje horizontal. Principal: pecho. Secundarios: tríceps y hombro.",
+      "dificultad": "Baja",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 1,
+          "nombre": "Pecho"
+        },
+        {
+          "id": 7,
+          "nombre": "Tríceps"
+        },
+        {
+          "id": 5,
+          "nombre": "Hombro"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "nombre": "Flexiones inclinadas",
+      "descripcion": "Variante sencilla de flexiones apoyando las manos en una superficie elevada. Principal: pecho.",
+      "dificultad": "Baja",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 1,
+          "nombre": "Pecho"
+        },
+        {
+          "id": 7,
+          "nombre": "Tríceps"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "nombre": "Press militar",
+      "descripcion": "Ejercicio de empuje vertical. Principal: hombro. Secundario: tríceps.",
+      "dificultad": "Intermedia",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 5,
+          "nombre": "Hombro"
+        },
+        {
+          "id": 7,
+          "nombre": "Tríceps"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "nombre": "Elevaciones laterales",
+      "descripcion": "Ejercicio de aislamiento para hombro.",
+      "dificultad": "Baja",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 5,
+          "nombre": "Hombro"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "nombre": "Face pull",
+      "descripcion": "Ejercicio de control escapular y hombro posterior. Principal: hombro. Secundario: espalda.",
+      "dificultad": "Baja",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 5,
+          "nombre": "Hombro"
+        },
+        {
+          "id": 2,
+          "nombre": "Espalda"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "nombre": "Dominadas",
+      "descripcion": "Ejercicio de tracción vertical con peso corporal. Principal: espalda. Secundario: bíceps.",
+      "dificultad": "Alta",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 2,
+          "nombre": "Espalda"
+        },
+        {
+          "id": 6,
+          "nombre": "Bíceps"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "nombre": "Jalón al pecho",
+      "descripcion": "Ejercicio de tracción vertical en polea. Principal: espalda. Secundario: bíceps.",
+      "dificultad": "Baja",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 2,
+          "nombre": "Espalda"
+        },
+        {
+          "id": 6,
+          "nombre": "Bíceps"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "nombre": "Remo con barra",
+      "descripcion": "Ejercicio de tracción horizontal. Principal: espalda. Secundario: bíceps.",
+      "dificultad": "Intermedia",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 2,
+          "nombre": "Espalda"
+        },
+        {
+          "id": 6,
+          "nombre": "Bíceps"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "nombre": "Remo sentado",
+      "descripcion": "Ejercicio de tracción horizontal en máquina o polea. Principal: espalda. Secundario: bíceps.",
+      "dificultad": "Baja",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 2,
+          "nombre": "Espalda"
+        },
+        {
+          "id": 6,
+          "nombre": "Bíceps"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "nombre": "Remo con pecho apoyado",
+      "descripcion": "Ejercicio de tracción horizontal que reduce la carga lumbar. Principal: espalda. Secundario: bíceps.",
+      "dificultad": "Intermedia",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 2,
+          "nombre": "Espalda"
+        },
+        {
+          "id": 6,
+          "nombre": "Bíceps"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "nombre": "Sentadilla",
+      "descripcion": "Ejercicio básico de tren inferior. Principal: pierna. Secundario: glúteo.",
+      "dificultad": "Intermedia",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 3,
+          "nombre": "Pierna"
+        },
+        {
+          "id": 4,
+          "nombre": "Glúteo"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "nombre": "Peso muerto",
+      "descripcion": "Ejercicio básico de fuerza para cadena posterior. Principal: pierna. Secundarios: espalda y glúteo.",
+      "dificultad": "Alta",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 3,
+          "nombre": "Pierna"
+        },
+        {
+          "id": 2,
+          "nombre": "Espalda"
+        },
+        {
+          "id": 4,
+          "nombre": "Glúteo"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "nombre": "Peso muerto rumano",
+      "descripcion": "Ejercicio de tren inferior con énfasis en cadena posterior. Principal: pierna. Secundario: glúteo.",
+      "dificultad": "Intermedia",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 3,
+          "nombre": "Pierna"
+        },
+        {
+          "id": 4,
+          "nombre": "Glúteo"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "nombre": "Hip thrust",
+      "descripcion": "Ejercicio de extensión de cadera. Principal: glúteo. Secundario: pierna.",
+      "dificultad": "Intermedia",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 4,
+          "nombre": "Glúteo"
+        },
+        {
+          "id": 3,
+          "nombre": "Pierna"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "nombre": "Prensa",
+      "descripcion": "Ejercicio de tren inferior realizado en máquina.",
+      "dificultad": "Baja",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 3,
+          "nombre": "Pierna"
+        },
+        {
+          "id": 4,
+          "nombre": "Glúteo"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "nombre": "Zancadas",
+      "descripcion": "Ejercicio unilateral de pierna. Principal: pierna. Secundario: glúteo.",
+      "dificultad": "Intermedia",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 3,
+          "nombre": "Pierna"
+        },
+        {
+          "id": 4,
+          "nombre": "Glúteo"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "nombre": "Curl femoral",
+      "descripcion": "Ejercicio de aislamiento para la parte posterior de la pierna.",
+      "dificultad": "Baja",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 3,
+          "nombre": "Pierna"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "nombre": "Extensión de cuádriceps",
+      "descripcion": "Ejercicio de aislamiento para la parte anterior de la pierna.",
+      "dificultad": "Baja",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 3,
+          "nombre": "Pierna"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "nombre": "Curl bíceps",
+      "descripcion": "Ejercicio de aislamiento para bíceps.",
+      "dificultad": "Baja",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 6,
+          "nombre": "Bíceps"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "nombre": "Curl martillo",
+      "descripcion": "Ejercicio de aislamiento para bíceps y flexores del codo.",
+      "dificultad": "Baja",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 6,
+          "nombre": "Bíceps"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "nombre": "Extensión tríceps",
+      "descripcion": "Ejercicio de aislamiento para tríceps.",
+      "dificultad": "Baja",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 7,
+          "nombre": "Tríceps"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "nombre": "Press francés",
+      "descripcion": "Ejercicio de aislamiento para tríceps realizado con barra o mancuernas.",
+      "dificultad": "Intermedia",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 7,
+          "nombre": "Tríceps"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "nombre": "Plancha abdominal",
+      "descripcion": "Ejercicio de estabilidad para el core.",
+      "dificultad": "Baja",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 8,
+          "nombre": "Abdomen"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "nombre": "Crunch en polea",
+      "descripcion": "Ejercicio de flexión de tronco para abdomen.",
+      "dificultad": "Baja",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 8,
+          "nombre": "Abdomen"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "nombre": "Elevaciones de piernas",
+      "descripcion": "Ejercicio de abdomen con énfasis en control de pelvis y core.",
+      "dificultad": "Intermedia",
+      "tipo": "Fuerza",
+      "gruposMusculares": [
+        {
+          "id": 8,
+          "nombre": "Abdomen"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "nombre": "Caminar 30 minutos",
+      "descripcion": "Ejercicio cardiovascular suave.",
+      "dificultad": "Baja",
+      "tipo": "Cardio",
+      "gruposMusculares": [
+        {
+          "id": 9,
+          "nombre": "Cardio"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "nombre": "Correr suave",
+      "descripcion": "Ejercicio cardiovascular de intensidad moderada. Principal: cardio. Secundario: pierna.",
+      "dificultad": "Intermedia",
+      "tipo": "Cardio",
+      "gruposMusculares": [
+        {
+          "id": 9,
+          "nombre": "Cardio"
+        },
+        {
+          "id": 3,
+          "nombre": "Pierna"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "nombre": "Intervalos en cinta",
+      "descripcion": "Trabajo cardiovascular por intervalos. Principal: cardio. Secundario: pierna.",
+      "dificultad": "Alta",
+      "tipo": "Cardio",
+      "gruposMusculares": [
+        {
+          "id": 9,
+          "nombre": "Cardio"
+        },
+        {
+          "id": 3,
+          "nombre": "Pierna"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "nombre": "Bicicleta estática",
+      "descripcion": "Ejercicio cardiovascular de bajo impacto. Principal: cardio. Secundario: pierna.",
+      "dificultad": "Baja",
+      "tipo": "Cardio",
+      "gruposMusculares": [
+        {
+          "id": 9,
+          "nombre": "Cardio"
+        },
+        {
+          "id": 3,
+          "nombre": "Pierna"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "nombre": "Elíptica",
+      "descripcion": "Ejercicio cardiovascular de bajo impacto. Principal: cardio. Secundario: pierna.",
+      "dificultad": "Baja",
+      "tipo": "Cardio",
+      "gruposMusculares": [
+        {
+          "id": 9,
+          "nombre": "Cardio"
+        },
+        {
+          "id": 3,
+          "nombre": "Pierna"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "nombre": "Nadar",
+      "descripcion": "Ejercicio cardiovascular global. Principal: cardio. Secundarios: espalda y hombro.",
+      "dificultad": "Intermedia",
+      "tipo": "Cardio",
+      "gruposMusculares": [
+        {
+          "id": 9,
+          "nombre": "Cardio"
+        },
+        {
+          "id": 2,
+          "nombre": "Espalda"
+        },
+        {
+          "id": 5,
+          "nombre": "Hombro"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "nombre": "Remo ergómetro",
+      "descripcion": "Ejercicio cardiovascular con participación de espalda, pierna y core.",
+      "dificultad": "Intermedia",
+      "tipo": "Cardio",
+      "gruposMusculares": [
+        {
+          "id": 9,
+          "nombre": "Cardio"
+        },
+        {
+          "id": 2,
+          "nombre": "Espalda"
+        },
+        {
+          "id": 3,
+          "nombre": "Pierna"
+        },
+        {
+          "id": 8,
+          "nombre": "Abdomen"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "nombre": "Cat-Cow",
+      "descripcion": "Ejercicio de movilidad de columna para alternar flexión y extensión.",
+      "dificultad": "Baja",
+      "tipo": "Movilidad",
+      "gruposMusculares": [
+        {
+          "id": 2,
+          "nombre": "Espalda"
+        },
+        {
+          "id": 8,
+          "nombre": "Abdomen"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "nombre": "Rotaciones torácicas en medio arrodillado",
+      "descripcion": "Ejercicio de movilidad torácica para mejorar la rotación del tronco.",
+      "dificultad": "Baja",
+      "tipo": "Movilidad",
+      "gruposMusculares": [
+        {
+          "id": 2,
+          "nombre": "Espalda"
+        },
+        {
+          "id": 5,
+          "nombre": "Hombro"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "nombre": "World's Greatest Stretch",
+      "descripcion": "Ejercicio dinámico global con zancada, apertura de cadera y rotación torácica.",
+      "dificultad": "Intermedia",
+      "tipo": "Movilidad",
+      "gruposMusculares": [
+        {
+          "id": 3,
+          "nombre": "Pierna"
+        },
+        {
+          "id": 2,
+          "nombre": "Espalda"
+        },
+        {
+          "id": 4,
+          "nombre": "Glúteo"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "nombre": "Cossack Squat",
+      "descripcion": "Ejercicio de movilidad lateral de cadera, aductores y tren inferior.",
+      "dificultad": "Intermedia",
+      "tipo": "Movilidad",
+      "gruposMusculares": [
+        {
+          "id": 3,
+          "nombre": "Pierna"
+        },
+        {
+          "id": 4,
+          "nombre": "Glúteo"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "nombre": "Asian Squat",
+      "descripcion": "Posición de sentadilla profunda para movilidad de cadera, rodilla y tobillo.",
+      "dificultad": "Intermedia",
+      "tipo": "Movilidad",
+      "gruposMusculares": [
+        {
+          "id": 3,
+          "nombre": "Pierna"
+        },
+        {
+          "id": 4,
+          "nombre": "Glúteo"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "nombre": "90/90 Hip Switches",
+      "descripcion": "Ejercicio de movilidad de cadera basado en rotación interna y externa.",
+      "dificultad": "Intermedia",
+      "tipo": "Movilidad",
+      "gruposMusculares": [
+        {
+          "id": 3,
+          "nombre": "Pierna"
+        },
+        {
+          "id": 4,
+          "nombre": "Glúteo"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "nombre": "Wall Slides",
+      "descripcion": "Ejercicio de movilidad y control escapular realizado contra la pared.",
+      "dificultad": "Baja",
+      "tipo": "Movilidad",
+      "gruposMusculares": [
+        {
+          "id": 5,
+          "nombre": "Hombro"
+        },
+        {
+          "id": 2,
+          "nombre": "Espalda"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "nombre": "Serratus Punch",
+      "descripcion": "Ejercicio de activación y control escapular centrado en el serrato anterior.",
+      "dificultad": "Baja",
+      "tipo": "Movilidad",
+      "gruposMusculares": [
+        {
+          "id": 5,
+          "nombre": "Hombro"
+        },
+        {
+          "id": 2,
+          "nombre": "Espalda"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "nombre": "Y-Raise",
+      "descripcion": "Ejercicio de estabilidad escapular y control del hombro en forma de Y.",
+      "dificultad": "Baja",
+      "tipo": "Movilidad",
+      "gruposMusculares": [
+        {
+          "id": 5,
+          "nombre": "Hombro"
+        },
+        {
+          "id": 2,
+          "nombre": "Espalda"
+        }
+      ]
+    }
+  ],
+  "dias": [
+    {
+      "id": 1,
+      "rutinaId": 1,
+      "nombre": "Torso A",
+      "ordenDia": 1,
+      "descripcion": "Día de torso con énfasis en empuje horizontal.",
+      "ejercicioIds": [
+        1,
+        15,
+        17,
+        12,
+        30
+      ]
+    },
+    {
+      "id": 2,
+      "rutinaId": 1,
+      "nombre": "Pierna A",
+      "ordenDia": 2,
+      "descripcion": "Día de pierna con trabajo de fuerza.",
+      "ejercicioIds": [
+        20,
+        22,
+        24,
+        35
+      ]
+    },
+    {
+      "id": 3,
+      "rutinaId": 1,
+      "nombre": "Torso B",
+      "ordenDia": 3,
+      "descripcion": "Día de torso con variantes de empuje y tracción.",
+      "ejercicioIds": [
+        2,
+        16,
+        18,
+        13,
+        28,
+        32
+      ]
+    },
+    {
+      "id": 4,
+      "rutinaId": 1,
+      "nombre": "Pierna B",
+      "ordenDia": 4,
+      "descripcion": "Día de pierna complementario con cardio.",
+      "ejercicioIds": [
+        21,
+        25,
+        38
+      ]
+    },
+    {
+      "id": 5,
+      "rutinaId": 2,
+      "nombre": "Fullbody A",
+      "ordenDia": 1,
+      "descripcion": "Día de cuerpo completo con ejercicios básicos.",
+      "ejercicioIds": [
+        1,
+        17,
+        20,
+        32
+      ]
+    },
+    {
+      "id": 6,
+      "rutinaId": 2,
+      "nombre": "Fullbody B",
+      "ordenDia": 2,
+      "descripcion": "Día de cuerpo completo con tracción, pierna y cardio.",
+      "ejercicioIds": [
+        15,
+        12,
+        22,
+        36
+      ]
+    },
+    {
+      "id": 7,
+      "rutinaId": 2,
+      "nombre": "Cardio suave",
+      "ordenDia": 3,
+      "descripcion": "Sesión simple de cardio de baja intensidad.",
+      "ejercicioIds": [
+        35,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "id": 8,
+      "rutinaId": 3,
+      "nombre": "Movilidad",
+      "ordenDia": 1,
+      "descripcion": "Sesión centrada en cadera, columna torácica y control escapular.",
+      "ejercicioIds": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ]
+    },
+    {
+      "id": 9,
+      "rutinaId": 4,
+      "nombre": "Día A",
+      "ordenDia": 1,
+      "descripcion": "Primer día con ejercicios sencillos de cuerpo completo.",
+      "ejercicioIds": [
+        4,
+        16,
+        24,
+        32
+      ]
+    },
+    {
+      "id": 10,
+      "rutinaId": 4,
+      "nombre": "Día B",
+      "ordenDia": 2,
+      "descripcion": "Segundo día con empuje, tracción y tren inferior.",
+      "ejercicioIds": [
+        1,
+        18,
+        25,
+        35
+      ]
+    },
+    {
+      "id": 11,
+      "rutinaId": 4,
+      "nombre": "Día C",
+      "ordenDia": 3,
+      "descripcion": "Tercer día suave para consolidar técnica y movilidad.",
+      "ejercicioIds": [
+        20,
+        12,
+        38,
+        42,
+        48
+      ]
+    },
+    {
+      "id": 12,
+      "rutinaId": 5,
+      "nombre": "Fuerza A",
+      "ordenDia": 1,
+      "descripcion": "Día centrado en sentadilla, banca y remo.",
+      "ejercicioIds": [
+        20,
+        1,
+        17,
+        32
+      ]
+    },
+    {
+      "id": 13,
+      "rutinaId": 5,
+      "nombre": "Fuerza B",
+      "ordenDia": 2,
+      "descripcion": "Día centrado en peso muerto y empuje vertical.",
+      "ejercicioIds": [
+        21,
+        12,
+        15,
+        33
+      ]
+    },
+    {
+      "id": 14,
+      "rutinaId": 5,
+      "nombre": "Fuerza C",
+      "ordenDia": 3,
+      "descripcion": "Día de básicos con variantes moderadas.",
+      "ejercicioIds": [
+        20,
+        2,
+        19,
+        28,
+        30
+      ]
+    },
+    {
+      "id": 15,
+      "rutinaId": 6,
+      "nombre": "Cardio base",
+      "ordenDia": 1,
+      "descripcion": "Sesión de cardio moderado y bajo impacto.",
+      "ejercicioIds": [
+        35,
+        38,
+        39
+      ]
+    },
+    {
+      "id": 16,
+      "rutinaId": 6,
+      "nombre": "Movilidad cadera",
+      "ordenDia": 2,
+      "descripcion": "Trabajo suave de cadera, columna y pierna.",
+      "ejercicioIds": [
+        42,
+        44,
+        47,
+        46
+      ]
+    },
+    {
+      "id": 17,
+      "rutinaId": 6,
+      "nombre": "Cardio mixto",
+      "ordenDia": 3,
+      "descripcion": "Cardio variado con énfasis en resistencia general.",
+      "ejercicioIds": [
+        36,
+        41,
+        40
+      ]
+    },
+    {
+      "id": 18,
+      "rutinaId": 7,
+      "nombre": "Básicos A",
+      "ordenDia": 1,
+      "descripcion": "Día de técnica con empuje, tracción y pierna.",
+      "ejercicioIds": [
+        1,
+        18,
+        24,
+        32
+      ]
+    },
+    {
+      "id": 19,
+      "rutinaId": 7,
+      "nombre": "Básicos B",
+      "ordenDia": 2,
+      "descripcion": "Día de fuerza moderada y cardio suave.",
+      "ejercicioIds": [
+        20,
+        12,
+        16,
+        35
+      ]
+    },
+    {
+      "id": 20,
+      "rutinaId": 7,
+      "nombre": "Básicos C",
+      "ordenDia": 3,
+      "descripcion": "Día de cuerpo completo con movilidad final.",
+      "ejercicioIds": [
+        2,
+        22,
+        38,
+        48
+      ]
+    },
+    {
+      "id": 21,
+      "rutinaId": 8,
+      "nombre": "Cardio suave",
+      "ordenDia": 1,
+      "descripcion": "Sesión de bajo impacto para empezar a moverse.",
+      "ejercicioIds": [
+        35,
+        38,
+        42
+      ]
+    },
+    {
+      "id": 22,
+      "rutinaId": 8,
+      "nombre": "Cardio mixto",
+      "ordenDia": 2,
+      "descripcion": "Trabajo sencillo de resistencia general.",
+      "ejercicioIds": [
+        39,
+        41,
+        48
+      ]
+    },
+    {
+      "id": 23,
+      "rutinaId": 9,
+      "nombre": "Empuje básico",
+      "ordenDia": 1,
+      "descripcion": "Día de press banca con accesorios sencillos.",
+      "ejercicioIds": [
+        1,
+        10,
+        11,
+        30
+      ]
+    },
+    {
+      "id": 24,
+      "rutinaId": 9,
+      "nombre": "Pecho controlado",
+      "ordenDia": 2,
+      "descripcion": "Día de recorrido y control muscular.",
+      "ejercicioIds": [
+        5,
+        7,
+        8,
+        32
+      ]
+    },
+    {
+      "id": 25,
+      "rutinaId": 9,
+      "nombre": "Pecho completo",
+      "ordenDia": 3,
+      "descripcion": "Día mixto con empuje horizontal e inclinación.",
+      "ejercicioIds": [
+        2,
+        6,
+        9,
+        13
+      ]
+    },
+    {
+      "id": 26,
+      "rutinaId": 10,
+      "nombre": "Técnica",
+      "ordenDia": 1,
+      "descripcion": "Día de técnica de empuje y espalda de apoyo.",
+      "ejercicioIds": [
+        1,
+        18,
+        14,
+        10
+      ]
+    },
+    {
+      "id": 27,
+      "rutinaId": 10,
+      "nombre": "Volumen",
+      "ordenDia": 2,
+      "descripcion": "Día de volumen moderado de pecho y tríceps.",
+      "ejercicioIds": [
+        5,
+        3,
+        9,
+        30
+      ]
+    },
+    {
+      "id": 28,
+      "rutinaId": 11,
+      "nombre": "Sentadilla",
+      "ordenDia": 1,
+      "descripcion": "Día centrado en sentadilla y cuádriceps.",
+      "ejercicioIds": [
+        20,
+        24,
+        27,
+        32
+      ]
+    },
+    {
+      "id": 29,
+      "rutinaId": 11,
+      "nombre": "Cadena posterior",
+      "ordenDia": 2,
+      "descripcion": "Día de femoral, glúteo y control de cadera.",
+      "ejercicioIds": [
+        22,
+        23,
+        26,
+        47
+      ]
+    },
+    {
+      "id": 30,
+      "rutinaId": 11,
+      "nombre": "Unilateral",
+      "ordenDia": 3,
+      "descripcion": "Día de zancadas y movilidad de pierna.",
+      "ejercicioIds": [
+        25,
+        45,
+        46,
+        38
+      ]
+    },
+    {
+      "id": 31,
+      "rutinaId": 12,
+      "nombre": "Movilidad cadera",
+      "ordenDia": 1,
+      "descripcion": "Trabajo de cadera, tobillo y control de sentadilla.",
+      "ejercicioIds": [
+        44,
+        45,
+        46,
+        47
+      ]
+    },
+    {
+      "id": 32,
+      "rutinaId": 12,
+      "nombre": "Pierna suave",
+      "ordenDia": 2,
+      "descripcion": "Sesión ligera de pierna y cardio bajo impacto.",
+      "ejercicioIds": [
+        24,
+        25,
+        35,
+        42
+      ]
+    },
+    {
+      "id": 33,
+      "rutinaId": 13,
+      "nombre": "Pecho",
+      "ordenDia": 1,
+      "descripcion": "Día centrado en pecho y tríceps.",
+      "ejercicioIds": [
+        1,
+        2,
+        8,
+        31
+      ]
+    },
+    {
+      "id": 34,
+      "rutinaId": 13,
+      "nombre": "Espalda",
+      "ordenDia": 2,
+      "descripcion": "Día centrado en tracción vertical y horizontal.",
+      "ejercicioIds": [
+        15,
+        17,
+        16,
+        28
+      ]
+    },
+    {
+      "id": 35,
+      "rutinaId": 13,
+      "nombre": "Hombro",
+      "ordenDia": 3,
+      "descripcion": "Día centrado en hombro y estabilidad escapular.",
+      "ejercicioIds": [
+        12,
+        13,
+        14,
+        50
+      ]
+    },
+    {
+      "id": 36,
+      "rutinaId": 13,
+      "nombre": "Torso mixto",
+      "ordenDia": 4,
+      "descripcion": "Día mixto de empuje y tracción.",
+      "ejercicioIds": [
+        5,
+        19,
+        9,
+        29
+      ]
+    },
+    {
+      "id": 37,
+      "rutinaId": 14,
+      "nombre": "Glúteo fuerza",
+      "ordenDia": 1,
+      "descripcion": "Día de hip thrust y cadena posterior.",
+      "ejercicioIds": [
+        23,
+        22,
+        25,
+        32
+      ]
+    },
+    {
+      "id": 38,
+      "rutinaId": 14,
+      "nombre": "Core",
+      "ordenDia": 2,
+      "descripcion": "Día de abdomen y cardio suave.",
+      "ejercicioIds": [
+        32,
+        33,
+        34,
+        38
+      ]
+    },
+    {
+      "id": 39,
+      "rutinaId": 14,
+      "nombre": "Glúteo volumen",
+      "ordenDia": 3,
+      "descripcion": "Día de volumen de pierna y glúteo.",
+      "ejercicioIds": [
+        24,
+        23,
+        26,
+        47
+      ]
+    },
+    {
+      "id": 40,
+      "rutinaId": 15,
+      "nombre": "Upper A",
+      "ordenDia": 1,
+      "descripcion": "Torso con empuje horizontal y tracción pesada.",
+      "ejercicioIds": [
+        1,
+        15,
+        17,
+        13,
+        30
+      ]
+    },
+    {
+      "id": 41,
+      "rutinaId": 15,
+      "nombre": "Lower A",
+      "ordenDia": 2,
+      "descripcion": "Pierna con prioridad a sentadilla y cadena posterior.",
+      "ejercicioIds": [
+        20,
+        22,
+        24,
+        32
+      ]
+    },
+    {
+      "id": 42,
+      "rutinaId": 15,
+      "nombre": "Upper B",
+      "ordenDia": 3,
+      "descripcion": "Torso con empuje inclinado y espalda en polea.",
+      "ejercicioIds": [
+        2,
+        16,
+        18,
+        28,
+        31
+      ]
+    },
+    {
+      "id": 43,
+      "rutinaId": 15,
+      "nombre": "Lower B",
+      "ordenDia": 4,
+      "descripcion": "Pierna complementaria con unilateral y cardio suave.",
+      "ejercicioIds": [
+        21,
+        25,
+        26,
+        38
+      ]
+    },
+    {
+      "id": 44,
+      "rutinaId": 16,
+      "nombre": "Empuje",
+      "ordenDia": 1,
+      "descripcion": "Día centrado en pecho, hombro y tríceps.",
+      "ejercicioIds": [
+        1,
+        2,
+        5,
+        3,
+        30
+      ]
+    },
+    {
+      "id": 45,
+      "rutinaId": 16,
+      "nombre": "Tracción",
+      "ordenDia": 2,
+      "descripcion": "Día centrado en espalda y bíceps.",
+      "ejercicioIds": [
+        15,
+        17,
+        16,
+        18,
+        28
+      ]
+    },
+    {
+      "id": 46,
+      "rutinaId": 16,
+      "nombre": "Torso mixto",
+      "ordenDia": 3,
+      "descripcion": "Día mixto de torso con volumen moderado.",
+      "ejercicioIds": [
+        2,
+        19,
+        13,
+        14,
+        29
+      ]
+    },
+    {
+      "id": 47,
+      "rutinaId": 17,
+      "nombre": "Glúteo A",
+      "ordenDia": 1,
+      "descripcion": "Día centrado en hip thrust y fuerza de cadera.",
+      "ejercicioIds": [
+        23,
+        20,
+        25,
+        32
+      ]
+    },
+    {
+      "id": 48,
+      "rutinaId": 17,
+      "nombre": "Torso suave",
+      "ordenDia": 2,
+      "descripcion": "Día de torso para mantener equilibrio muscular.",
+      "ejercicioIds": [
+        2,
+        16,
+        18,
+        13
+      ]
+    },
+    {
+      "id": 49,
+      "rutinaId": 17,
+      "nombre": "Pierna",
+      "ordenDia": 3,
+      "descripcion": "Día centrado en pierna completa.",
+      "ejercicioIds": [
+        24,
+        22,
+        27,
+        26
+      ]
+    },
+    {
+      "id": 50,
+      "rutinaId": 17,
+      "nombre": "Glúteo B",
+      "ordenDia": 4,
+      "descripcion": "Día complementario de glúteo, unilateral y cardio.",
+      "ejercicioIds": [
+        23,
+        25,
+        38,
+        47
+      ]
+    },
+    {
+      "id": 51,
+      "rutinaId": 18,
+      "nombre": "Máquinas A",
+      "ordenDia": 1,
+      "descripcion": "Día con prensa, jalón y press inclinado.",
+      "ejercicioIds": [
+        24,
+        16,
+        2,
+        32
+      ]
+    },
+    {
+      "id": 52,
+      "rutinaId": 18,
+      "nombre": "Máquinas B",
+      "ordenDia": 2,
+      "descripcion": "Día con remo, pierna y hombro.",
+      "ejercicioIds": [
+        18,
+        27,
+        26,
+        13
+      ]
+    },
+    {
+      "id": 53,
+      "rutinaId": 18,
+      "nombre": "Máquinas C",
+      "ordenDia": 3,
+      "descripcion": "Día de repaso general con cardio final.",
+      "ejercicioIds": [
+        1,
+        19,
+        23,
+        39
+      ]
+    },
+    {
+      "id": 54,
+      "rutinaId": 19,
+      "nombre": "Cadera A",
+      "ordenDia": 1,
+      "descripcion": "Trabajo de movilidad de cadera y tobillo.",
+      "ejercicioIds": [
+        44,
+        45,
+        46,
+        47
+      ]
+    },
+    {
+      "id": 55,
+      "rutinaId": 19,
+      "nombre": "Cadera B",
+      "ordenDia": 2,
+      "descripcion": "Movilidad suave con control escapular.",
+      "ejercicioIds": [
+        42,
+        43,
+        48,
+        49
+      ]
+    },
+    {
+      "id": 56,
+      "rutinaId": 20,
+      "nombre": "Banca pesado",
+      "ordenDia": 1,
+      "descripcion": "Día de banca pesada con accesorios de empuje.",
+      "ejercicioIds": [
+        1,
+        2,
+        3,
+        30,
+        14
+      ]
+    },
+    {
+      "id": 57,
+      "rutinaId": 20,
+      "nombre": "Pierna pesado",
+      "ordenDia": 2,
+      "descripcion": "Día de sentadilla y cadena posterior.",
+      "ejercicioIds": [
+        20,
+        22,
+        24,
+        33
+      ]
+    },
+    {
+      "id": 58,
+      "rutinaId": 20,
+      "nombre": "Torso volumen",
+      "ordenDia": 3,
+      "descripcion": "Volumen de torso para pecho, espalda y hombro.",
+      "ejercicioIds": [
+        2,
+        17,
+        16,
+        13,
+        28
+      ]
+    },
+    {
+      "id": 59,
+      "rutinaId": 20,
+      "nombre": "Peso muerto",
+      "ordenDia": 4,
+      "descripcion": "Día centrado en peso muerto y espalda.",
+      "ejercicioIds": [
+        21,
+        15,
+        19,
+        32
+      ]
+    },
+    {
+      "id": 60,
+      "rutinaId": 21,
+      "nombre": "Banca técnica",
+      "ordenDia": 1,
+      "descripcion": "Día de banca controlada con espalda de apoyo.",
+      "ejercicioIds": [
+        1,
+        18,
+        14,
+        30
+      ]
+    },
+    {
+      "id": 61,
+      "rutinaId": 21,
+      "nombre": "Banca volumen",
+      "ordenDia": 2,
+      "descripcion": "Día de volumen con variantes inclinadas y aislamiento de pecho.",
+      "ejercicioIds": [
+        2,
+        1,
+        7,
+        13,
+        31
+      ]
+    },
+    {
+      "id": 62,
+      "rutinaId": 21,
+      "nombre": "Banca intensidad",
+      "ordenDia": 3,
+      "descripcion": "Día pesado con accesorios básicos.",
+      "ejercicioIds": [
+        1,
+        3,
+        15,
+        32
+      ]
+    },
+    {
+      "id": 63,
+      "rutinaId": 22,
+      "nombre": "Básicos A",
+      "ordenDia": 1,
+      "descripcion": "Día pesado de sentadilla, banca y remo.",
+      "ejercicioIds": [
+        20,
+        1,
+        17
+      ]
+    },
+    {
+      "id": 64,
+      "rutinaId": 22,
+      "nombre": "Básicos B",
+      "ordenDia": 2,
+      "descripcion": "Día pesado de peso muerto y press militar.",
+      "ejercicioIds": [
+        21,
+        12,
+        15
+      ]
+    },
+    {
+      "id": 65,
+      "rutinaId": 22,
+      "nombre": "Básicos C",
+      "ordenDia": 3,
+      "descripcion": "Día de variantes con volumen medio.",
+      "ejercicioIds": [
+        20,
+        2,
+        19,
+        33
+      ]
+    },
+    {
+      "id": 66,
+      "rutinaId": 23,
+      "nombre": "Torso empuje",
+      "ordenDia": 1,
+      "descripcion": "Día pesado de empuje y accesorios.",
+      "ejercicioIds": [
+        1,
+        12,
+        3,
+        30
+      ]
+    },
+    {
+      "id": 67,
+      "rutinaId": 23,
+      "nombre": "Torso tracción",
+      "ordenDia": 2,
+      "descripcion": "Día pesado de tracción y bíceps.",
+      "ejercicioIds": [
+        15,
+        17,
+        19,
+        28
+      ]
+    },
+    {
+      "id": 68,
+      "rutinaId": 24,
+      "nombre": "Sentadilla",
+      "ordenDia": 1,
+      "descripcion": "Día centrado en sentadilla y cuádriceps.",
+      "ejercicioIds": [
+        20,
+        24,
+        27,
+        32
+      ]
+    },
+    {
+      "id": 69,
+      "rutinaId": 24,
+      "nombre": "Cadena posterior",
+      "ordenDia": 2,
+      "descripcion": "Día centrado en peso muerto y femoral.",
+      "ejercicioIds": [
+        21,
+        22,
+        26,
+        23
+      ]
+    },
+    {
+      "id": 70,
+      "rutinaId": 25,
+      "nombre": "Vertical",
+      "ordenDia": 1,
+      "descripcion": "Día de tracción vertical.",
+      "ejercicioIds": [
+        15,
+        16,
+        14,
+        28
+      ]
+    },
+    {
+      "id": 71,
+      "rutinaId": 25,
+      "nombre": "Horizontal",
+      "ordenDia": 2,
+      "descripcion": "Día de tracción horizontal.",
+      "ejercicioIds": [
+        17,
+        18,
+        19,
+        29
+      ]
+    },
+    {
+      "id": 72,
+      "rutinaId": 25,
+      "nombre": "Mixto",
+      "ordenDia": 3,
+      "descripcion": "Día mixto con espalda y core.",
+      "ejercicioIds": [
+        15,
+        19,
+        32,
+        33
+      ]
+    },
+    {
+      "id": 73,
+      "rutinaId": 26,
+      "nombre": "Fuerza torso",
+      "ordenDia": 1,
+      "descripcion": "Torso de fuerza con accesorios básicos.",
+      "ejercicioIds": [
+        1,
+        15,
+        12,
+        17
+      ]
+    },
+    {
+      "id": 74,
+      "rutinaId": 26,
+      "nombre": "Cardio base",
+      "ordenDia": 2,
+      "descripcion": "Cardio moderado para mejorar resistencia.",
+      "ejercicioIds": [
+        36,
+        38,
+        39
+      ]
+    },
+    {
+      "id": 75,
+      "rutinaId": 26,
+      "nombre": "Fuerza pierna",
+      "ordenDia": 3,
+      "descripcion": "Pierna de fuerza con básicos.",
+      "ejercicioIds": [
+        20,
+        22,
+        24,
+        32
+      ]
+    },
+    {
+      "id": 76,
+      "rutinaId": 26,
+      "nombre": "Intervalos",
+      "ordenDia": 4,
+      "descripcion": "Cardio intenso por intervalos.",
+      "ejercicioIds": [
+        37,
+        41,
+        33
+      ]
+    },
+    {
+      "id": 77,
+      "rutinaId": 26,
+      "nombre": "Movilidad",
+      "ordenDia": 5,
+      "descripcion": "Sesión de descarga y movilidad general.",
+      "ejercicioIds": [
+        42,
+        44,
+        48,
+        47
+      ]
+    },
+    {
+      "id": 78,
+      "rutinaId": 27,
+      "nombre": "Push A",
+      "ordenDia": 1,
+      "descripcion": "Empuje con prioridad a pecho.",
+      "ejercicioIds": [
+        1,
+        2,
+        9,
+        13,
+        30
+      ]
+    },
+    {
+      "id": 79,
+      "rutinaId": 27,
+      "nombre": "Pull A",
+      "ordenDia": 2,
+      "descripcion": "Tracción con prioridad a espalda.",
+      "ejercicioIds": [
+        15,
+        17,
+        16,
+        28
+      ]
+    },
+    {
+      "id": 80,
+      "rutinaId": 27,
+      "nombre": "Legs A",
+      "ordenDia": 3,
+      "descripcion": "Pierna completa con énfasis en sentadilla.",
+      "ejercicioIds": [
+        20,
+        24,
+        26,
+        32
+      ]
+    },
+    {
+      "id": 81,
+      "rutinaId": 27,
+      "nombre": "Push B",
+      "ordenDia": 4,
+      "descripcion": "Empuje con prioridad a hombro.",
+      "ejercicioIds": [
+        12,
+        3,
+        13,
+        31
+      ]
+    },
+    {
+      "id": 82,
+      "rutinaId": 27,
+      "nombre": "Pull B",
+      "ordenDia": 5,
+      "descripcion": "Tracción con volumen de espalda y bíceps.",
+      "ejercicioIds": [
+        19,
+        18,
+        14,
+        29
+      ]
+    },
+    {
+      "id": 83,
+      "rutinaId": 27,
+      "nombre": "Legs B",
+      "ordenDia": 6,
+      "descripcion": "Pierna con énfasis en cadena posterior.",
+      "ejercicioIds": [
+        22,
+        23,
+        25,
+        38
+      ]
+    },
+    {
+      "id": 84,
+      "rutinaId": 28,
+      "nombre": "Vertical pesado",
+      "ordenDia": 1,
+      "descripcion": "Tracción vertical pesada.",
+      "ejercicioIds": [
+        15,
+        16,
+        28,
+        32
+      ]
+    },
+    {
+      "id": 85,
+      "rutinaId": 28,
+      "nombre": "Horizontal pesado",
+      "ordenDia": 2,
+      "descripcion": "Remo pesado y control escapular.",
+      "ejercicioIds": [
+        17,
+        19,
+        14,
+        29
+      ]
+    },
+    {
+      "id": 86,
+      "rutinaId": 28,
+      "nombre": "Volumen",
+      "ordenDia": 3,
+      "descripcion": "Volumen de espalda en polea y máquina.",
+      "ejercicioIds": [
+        16,
+        18,
+        19,
+        33
+      ]
+    },
+    {
+      "id": 87,
+      "rutinaId": 28,
+      "nombre": "Técnica",
+      "ordenDia": 4,
+      "descripcion": "Día suave de técnica, hombro posterior y movilidad.",
+      "ejercicioIds": [
+        14,
+        48,
+        49,
+        42
+      ]
+    },
+    {
+      "id": 88,
+      "rutinaId": 29,
+      "nombre": "Zona 2",
+      "ordenDia": 1,
+      "descripcion": "Cardio suave y constante.",
+      "ejercicioIds": [
+        35,
+        38
+      ]
+    },
+    {
+      "id": 89,
+      "rutinaId": 29,
+      "nombre": "Piscina",
+      "ordenDia": 2,
+      "descripcion": "Trabajo cardiovascular global en piscina.",
+      "ejercicioIds": [
+        40,
+        42,
+        48
+      ]
+    },
+    {
+      "id": 90,
+      "rutinaId": 29,
+      "nombre": "Mixto",
+      "ordenDia": 3,
+      "descripcion": "Cardio variado de intensidad media.",
+      "ejercicioIds": [
+        39,
+        41
+      ]
+    },
+    {
+      "id": 91,
+      "rutinaId": 29,
+      "nombre": "Intervalos suaves",
+      "ordenDia": 4,
+      "descripcion": "Intervalos controlados sin llegar al máximo.",
+      "ejercicioIds": [
+        36,
+        38,
+        47
+      ]
+    },
+    {
+      "id": 92,
+      "rutinaId": 30,
+      "nombre": "Cadera",
+      "ordenDia": 1,
+      "descripcion": "Movilidad de cadera y tren inferior.",
+      "ejercicioIds": [
+        44,
+        45,
+        46,
+        47
+      ]
+    },
+    {
+      "id": 93,
+      "rutinaId": 30,
+      "nombre": "Torácica",
+      "ordenDia": 2,
+      "descripcion": "Movilidad de columna y rotación torácica.",
+      "ejercicioIds": [
+        42,
+        43,
+        48
+      ]
+    },
+    {
+      "id": 94,
+      "rutinaId": 30,
+      "nombre": "Escápula",
+      "ordenDia": 3,
+      "descripcion": "Control escapular y hombro.",
+      "ejercicioIds": [
+        48,
+        49,
+        50,
+        14
+      ]
+    },
+    {
+      "id": 95,
+      "rutinaId": 31,
+      "nombre": "Pesado A",
+      "ordenDia": 1,
+      "descripcion": "Día completo con banca y sentadilla.",
+      "ejercicioIds": [
+        1,
+        20,
+        17,
+        32
+      ]
+    },
+    {
+      "id": 96,
+      "rutinaId": 31,
+      "nombre": "Pesado B",
+      "ordenDia": 2,
+      "descripcion": "Día completo con peso muerto y press militar.",
+      "ejercicioIds": [
+        21,
+        12,
+        15,
+        33
+      ]
+    },
+    {
+      "id": 97,
+      "rutinaId": 31,
+      "nombre": "Pesado C",
+      "ordenDia": 3,
+      "descripcion": "Día completo con variantes y accesorios.",
+      "ejercicioIds": [
+        5,
+        22,
+        19,
+        3
+      ]
+    }
+  ]
+}

@@ -2,7 +2,12 @@
 
 GymBook es una aplicación web para explorar rutinas de gimnasio y consultar ejercicios. Nació como proyecto final de 1.º de Desarrollo de Aplicaciones Web (DAW). La entrega original incluía una interfaz en HTML, CSS y JavaScript y una API REST en Java y Spring Boot.
 
-La modernización añade una interfaz responsive en React para el recorrido de consulta. Ambas interfaces usan la misma API. El cliente académico se conserva en [`src/main/resources/static/`](src/main/resources/static/) con sus operaciones de gestión. La interfaz modernizada se ejecuta en local y está orientada a la consulta.
+La interfaz responsive en React ofrece el mismo recorrido de consulta en dos modos.
+
+| Modo | Origen de los datos | Ejecución |
+| --- | --- | --- |
+| Demo estática para GitHub Pages | Copia de los ejemplos de Spring Boot incluida en la compilación | El navegador carga archivos estáticos bajo `/gymbook/`. |
+| Aplicación full-stack local | API REST de Spring Boot y H2 en memoria | React consulta la API en directo. El [cliente académico](src/main/resources/static/) permite gestionar los datos durante la sesión. |
 
 ## Qué puedes hacer
 
@@ -38,9 +43,30 @@ Interfaz académica ─────────────────┘      
                                Controlador → Servicio → Repositorio → H2
 ```
 
-El cliente React consulta solo los recursos de lectura. Para mostrar una rutina pide en paralelo su ficha y sus días ordenados. Los filtros de biblioteca y catálogo operan sobre los datos ya cargados. La API académica conserva las operaciones CRUD de deportistas, rutinas, días de entrenamiento, ejercicios y grupos musculares. H2 se ejecuta en memoria y el servidor carga datos de ejemplo en cada arranque. Consulta el [diagrama de clases](assets/uml/diagramaClasesGymbook.png) y las [decisiones técnicas](DESIGN.md).
+En modo full-stack React consulta solo los recursos de lectura. Para mostrar una rutina pide en paralelo su ficha y sus días ordenados. Los filtros de biblioteca y catálogo operan sobre los datos ya cargados. La API académica conserva las operaciones CRUD de deportistas, rutinas, días de entrenamiento, ejercicios y grupos musculares. H2 se ejecuta en memoria y el servidor carga datos de ejemplo en cada arranque. Consulta el [diagrama de clases](assets/uml/diagramaClasesGymbook.png) y las [decisiones técnicas](DESIGN.md).
 
-## Instalación y ejecución local
+## Demo estática para GitHub Pages
+
+Para probar la demo basta con Node.js 24 y npm. Desde la raíz del repositorio ejecuta
+
+```sh
+cd frontend
+npm ci
+npm run build:demo
+npm run preview:demo -- --strictPort
+```
+
+Abre la [biblioteca](http://127.0.0.1:4173/gymbook/), el [detalle de Torso/Pierna](http://127.0.0.1:4173/gymbook/#/rutinas/1) o el [catálogo](http://127.0.0.1:4173/gymbook/#/ejercicios). En la demo, React Router gestiona la parte de la dirección que sigue a `#`. Al recargar un enlace, Pages sirve siempre el índice de `/gymbook/`.
+
+### Actualizar los ejemplos
+
+La [copia incluida](frontend/src/demo.json) contiene 31 rutinas, 97 días y 50 ejercicios. Para renovarla, arranca la API con los datos iniciales de H2 como se indica más abajo y ejecuta `npm run export:demo` en `frontend/`. El [exportador](frontend/scripts/export-demo.mjs) consulta las rutinas, los días ordenados de cada rutina y el catálogo. Conserva solo el alias de cada autor y enlaza los ejercicios por ID. Revisa los cambios de `src/demo.json` y vuelve a compilar con `npm run build:demo`. Los cambios de una sesión local solo pasan a la demo al repetir la exportación y la compilación.
+
+### Publicación manual
+
+El [workflow de Pages](.github/workflows/pages.yml) se ejecuta manualmente. Para la primera publicación, una vez incorporado el workflow a la rama principal, selecciona **Settings → Pages → Build and deployment → Source → GitHub Actions**. En **Actions → Demo de GymBook en GitHub Pages → Run workflow**, elige `main`. El proceso instala las dependencias con `npm ci`, compila en modo demo y publica únicamente `frontend/dist/`. La compilación utiliza el JSON del repositorio y prescinde de Java y H2. [Guía de GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
+
+## Aplicación full-stack local
 
 Necesitas Git, JDK 21, Node.js 24 con npm y acceso a los registros de dependencias en la primera instalación. Maven Wrapper descarga la versión de Maven definida por el proyecto. Los puertos locales 8080 y 5173 deben estar libres.
 
@@ -89,7 +115,7 @@ Si la JVM bloquea el autoacoplamiento de Mockito, carga como agente el JAR que M
 
 Puedes usar el mismo argumento al ejecutar `package`.
 
-En `frontend/`, tras ejecutar `npm ci`, estos comandos comprueban TypeScript, generan `frontend/dist/` y previsualizan la compilación en local.
+En `frontend/`, tras ejecutar `npm ci`, estos comandos comprueban TypeScript y previsualizan la compilación conectada a Spring. Los dos modos de compilación escriben en `frontend/dist/`, así que usa el comando de previsualización correspondiente a la última compilación.
 
 ```sh
 npm run build
@@ -100,4 +126,4 @@ Con Spring Boot en marcha, abre [la previsualización](http://127.0.0.1:4173/).
 
 ## Código fuente y archivos locales
 
-El repositorio incluye el código de las dos interfaces, las capturas y el archivo de bloqueo de npm. Los archivos de entorno, configuraciones locales con credenciales, bases de datos en disco, dependencias instaladas y salidas de compilación quedan fuera del repositorio. La guía de arranque limita el backend a localhost y desactiva la consola de H2. La publicación del código en GitHub es independiente de una demo pública, que queda pendiente.
+El repositorio incluye el código de las dos interfaces, las capturas, los datos de demostración y el archivo de bloqueo de npm. Los archivos de entorno, configuraciones locales con credenciales, bases de datos en disco, dependencias instaladas y salidas de compilación quedan fuera del repositorio. La guía de arranque limita el backend a localhost y desactiva la consola de H2.

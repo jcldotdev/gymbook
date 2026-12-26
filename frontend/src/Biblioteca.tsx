@@ -1,14 +1,14 @@
 import { useLocation, useSearchParams, Link } from 'react-router'
 import { ArrowUpRight, CalendarDays, LayoutGrid, List, UserRound } from 'lucide-react'
 import { obtenerRutinas, type Rutina } from './api'
-import { Buscador, Consulta, Filtro, Mensaje, normalizar } from './ui'
+import { Buscador, Consulta, Filtro, foto, marca, Mensaje, normalizar } from './ui'
 import { fotoRutina, frecuencia, tituloRutina } from './rutinas'
 
 function Tarjeta({ rutina, origen }: { rutina: Rutina; origen: string }) {
   return (
     <Link to={`/rutinas/${rutina.id}`} state={{ origen }} className="tarjeta group">
       <div className="foto">
-        <img src={`/images/${fotoRutina(rutina)}.webp`} loading="lazy" alt="" />
+        <img src={foto(fotoRutina(rutina))} loading="lazy" alt="" />
         <span className="dias"><CalendarDays size={15} />{frecuencia(rutina.diasSemana)}</span>
       </div>
       <div className="info">
@@ -17,7 +17,7 @@ function Tarjeta({ rutina, origen }: { rutina: Rutina; origen: string }) {
         <div className="autor">
           {rutina.deportista
             ? <UserRound size={16} />
-            : <img alt="" src="/marca.svg" width="19" />}
+            : <img alt="" src={marca} width="19" />}
           {rutina.deportista?.nombre || 'GymBook'}
         </div>
         <span className="flecha"><ArrowUpRight size={20} /></span>
@@ -81,10 +81,10 @@ export function Biblioteca() {
     <div className="wrap">
       <title>Biblioteca de rutinas · GymBook</title>
       <div className="portada portada-biblioteca">
-        <img alt="" src="/images/portada.webp" fetchPriority="high" />
+        <img alt="" src={foto('portada')} fetchPriority="high" />
         <div className="wrap">
           <div className="nombre-biblioteca">
-            <img src="/marca.svg" alt="" />
+            <img src={marca} alt="" />
             <h1 className="titular">GYMBOOK</h1>
           </div>
           <p>Biblioteca de rutinas</p>
