@@ -106,8 +106,19 @@ label.control { min-width: 12rem; }
 }
 .cuadricula { @apply grid gap-5 sm:grid-cols-2 lg:grid-cols-3; }
 .tarjeta {
-  @apply flex min-w-0 flex-col overflow-hidden rounded-2xl border border-white/10 bg-panel transition-colors hover:border-accent/70;
+  @apply relative flex min-w-0 flex-col overflow-hidden rounded-2xl border border-white/10 bg-panel transition-colors;
 }
+.tarjeta:is(:hover, :focus) { border-color: var(--color-accent); }
+/* El refuerzo se pinta por encima de la foto, incluso durante su ampliación. */
+.tarjeta::after {
+  content: "";
+  @apply pointer-events-none absolute inset-0 transition-shadow;
+  border-radius: calc(var(--radius-2xl) - 1px);
+}
+.tarjeta:is(:hover, :focus)::after {
+  box-shadow: inset 0 0 0 1px var(--color-accent);
+}
+.tarjeta:focus, .ejercicios summary:focus { outline: none; }
 .foto { @apply relative aspect-[2.4] overflow-hidden bg-black; }
 .foto img { @apply h-full w-full object-cover motion-safe:transition-transform motion-safe:duration-500; }
 .tarjeta:hover .foto img { transform: scale(1.05); }
@@ -140,6 +151,15 @@ label.control { min-width: 12rem; }
 }
 .selector button[aria-pressed=true] { @apply border-accent bg-accent text-black; }
 .ejercicios { @apply divide-y divide-line rounded-2xl border border-line bg-panel; }
+.ejercicios details { position: relative; }
+/* El contorno de cada fila cubre los separadores y la descripción desplegada. */
+.ejercicios details:is(:hover, :focus-within) summary::after {
+  content: "";
+  @apply pointer-events-none absolute -inset-px border border-accent;
+  box-shadow: inset 0 0 0 1px var(--color-accent);
+}
+.ejercicios details:first-child summary::after { @apply rounded-t-2xl; }
+.ejercicios details:last-child summary::after { @apply rounded-b-2xl; }
 .ejercicios summary { @apply flex items-center gap-4 p-5; }
 .ejercicios summary::-webkit-details-marker { display: none; }
 .ejercicios summary:hover strong { color: var(--color-accent); }
