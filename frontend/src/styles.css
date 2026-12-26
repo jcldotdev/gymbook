@@ -81,7 +81,10 @@ nav .active svg { color: var(--color-accent); }
 }
 .control { @apply min-w-0 gap-3 px-4; }
 .control svg { @apply shrink-0 text-muted; }
-.control:focus-within { border-color: var(--color-accent); }
+.control:focus-within {
+  border-color: var(--color-accent);
+  box-shadow: inset 0 0 0 1px var(--color-accent);
+}
 .control input:focus { outline: none; }
 .control input::placeholder { color: var(--color-muted); }
 .control input::-webkit-search-cancel-button { display: none; }
